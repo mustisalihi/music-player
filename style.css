@@ -1,0 +1,186 @@
+/* pastel theme colors (mint and coral) */
+:root {
+    --page: #F0FAF7;
+    --text: #24403A;
+    --ink: #123A33;
+    --mist: #E3F5EF;
+    --mint-light: #BFE8DC;
+    --mint: #8FD5C0;
+    --mint-dark: #6FC4AA;
+    --coral: #FFB4A2;
+    --coral-dark: #FF9A85;
+    --coral-ink: #5A1E12;
+    --radius: 16px;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: var(--page);
+    color: var(--text);
+}
+
+.container {
+    width: 400px;
+}
+
+.card {
+    border: none;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(40, 120, 100, 0.15);
+}
+
+.card-footer {
+    background: var(--mist);
+    border-top: none;
+}
+
+#music-details {
+    border-bottom-color: var(--mint-light) !important;
+}
+
+.title {
+    margin-bottom: 0;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+#progress .times,
+.card-footer,
+.volume-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.volume-container i {
+    margin-right: 5px;
+    color: var(--mint-dark);
+}
+
+/* buttons */
+.btn-pastel {
+    background: var(--mint);
+    border-color: var(--mint);
+    color: var(--ink);
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-pastel:hover,
+.btn-pastel:focus {
+    background: var(--mint-dark);
+    border-color: var(--mint-dark);
+    color: var(--ink);
+}
+
+.btn-pastel:active {
+    transform: scale(0.94);
+}
+
+#play {
+    background: var(--coral);
+    border-color: var(--coral);
+    color: var(--coral-ink);
+}
+
+#play:hover,
+#play:focus {
+    background: var(--coral-dark);
+    border-color: var(--coral-dark);
+    color: var(--coral-ink);
+}
+
+/* range sliders */
+.form-range {
+    accent-color: var(--mint-dark);
+}
+
+.form-range::-webkit-slider-thumb {
+    background: var(--mint-dark);
+}
+
+.form-range::-moz-range-thumb {
+    background: var(--mint-dark);
+}
+
+.form-range::-webkit-slider-runnable-track {
+    background: var(--mint-light);
+}
+
+.form-range::-moz-range-track {
+    background: var(--mint-light);
+}
+
+/* song list */
+.list-group-item {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.list-group-item:hover {
+    background: var(--mist);
+}
+
+.badge-accent {
+    background: var(--mint-light);
+    color: var(--ink);
+}
+
+li.playing,
+li.playing:hover {
+    background: var(--coral);
+    color: var(--coral-ink);
+}
+
+li.playing .badge-accent {
+    background: #fff;
+    color: var(--coral-ink);
+}
+
+/* equal width and height so rounded-circle buttons are real circles */
+#controls .btn {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+}
+
+#controls .btn-sm {
+    width: 36px;
+    height: 36px;
+    margin: 0 6px;
+}
+
+/* shuffle and repeat buttons while they are switched on */
+#controls .mode-on,
+#controls .mode-on:hover {
+    background: var(--coral);
+    border-color: var(--coral);
+    color: var(--coral-ink);
+}
+
+/* small "1" in the corner of the repeat button for repeat one */
+#repeat {
+    position: relative;
+}
+
+#repeat.repeat-one::after {
+    content: "1";
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: #fff;
+    font-size: 10px;
+    line-height: 14px;
+}
+
+#controls #play {
+    width: 56px;
+    height: 56px;
+}

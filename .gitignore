@@ -1,0 +1,10 @@
+# Copyrighted songs and cover images (add your own locally)
+mp3/
+img/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
